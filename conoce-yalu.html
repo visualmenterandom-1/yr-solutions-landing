@@ -276,21 +276,8 @@
 </div>
 <div class="hidden md:flex items-center gap-3">
 <!-- Language Selector Desktop -->
-<div class="inline-flex items-center p-1 bg-surface-container/90 border border-outline-variant/40 rounded-full shadow-2xs gap-0.5 text-xs font-bold" role="group" aria-label="Cambiar idioma / Change language">
-    <button type="button" onclick="setSiteLanguage('es')" class="lang-btn-es inline-flex items-center gap-1.5 px-2.5 py-1 rounded-full transition-all duration-200 bg-primary text-white shadow-2xs" title="Español">
-        <svg class="w-4 h-3 rounded-[2px] shadow-2xs shrink-0" viewBox="0 0 640 480" aria-hidden="true">
-            <path fill="#aa151b" d="M0 0h640v480H0z"/>
-            <path fill="#f1bf00" d="M0 120h640v240H0z"/>
-            <g transform="translate(160 240) scale(1.6)">
-                <path fill="#aa151b" d="M-20-30h40v35c0 15-20 25-20 25s-20-10-20-25z"/>
-                <path fill="#f1bf00" d="M-14-24h28v28c0 10-14 18-14 18s-14-8-14-18z"/>
-                <circle cx="0" cy="-6" r="6" fill="#aa151b"/>
-                <path fill="#f1bf00" d="M-18-36l6-10 12 6 12-6 6 10z"/>
-            </g>
-        </svg>
-        <span class="tracking-wider text-xs font-bold">ES</span>
-    </button>
-    <button type="button" onclick="setSiteLanguage('en')" class="lang-btn-en inline-flex items-center gap-1.5 px-2.5 py-1 rounded-full transition-all duration-200 text-text-secondary hover:text-primary" title="English">
+<div class="inline-flex items-center p-1 bg-surface-container/90 border border-outline-variant/40 rounded-full shadow-2xs gap-0.5 text-xs font-bold notranslate" role="group" aria-label="Cambiar idioma / Change language" translate="no">
+    <button type="button" onclick="setSiteLanguage('en')" class="lang-btn-en inline-flex items-center gap-1.5 px-2.5 py-1 rounded-full transition-all duration-200 bg-primary text-white shadow-2xs" title="English">
         <svg class="w-4 h-3 rounded-[2px] shadow-2xs shrink-0" viewBox="0 0 640 480" aria-hidden="true">
             <g fill="#b22234">
                 <path d="M0 0h640v37H0zm0 74h640v37H0zm0 74h640v37H0zm0 74h640v37H0zm0 74h640v37H0zm0 74h640v37H0zm0 74h640v37H0z"/>
@@ -310,6 +297,19 @@
         </svg>
         <span class="tracking-wider text-xs font-bold">EN</span>
     </button>
+    <button type="button" onclick="setSiteLanguage('es')" class="lang-btn-es inline-flex items-center gap-1.5 px-2.5 py-1 rounded-full transition-all duration-200 text-text-secondary hover:text-primary" title="Español">
+        <svg class="w-4 h-3 rounded-[2px] shadow-2xs shrink-0" viewBox="0 0 640 480" aria-hidden="true">
+            <path fill="#aa151b" d="M0 0h640v480H0z"/>
+            <path fill="#f1bf00" d="M0 120h640v240H0z"/>
+            <g transform="translate(160 240) scale(1.6)">
+                <path fill="#aa151b" d="M-20-30h40v35c0 15-20 25-20 25s-20-10-20-25z"/>
+                <path fill="#f1bf00" d="M-14-24h28v28c0 10-14 18-14 18s-14-8-14-18z"/>
+                <circle cx="0" cy="-6" r="6" fill="#aa151b"/>
+                <path fill="#f1bf00" d="M-18-36l6-10 12 6 12-6 6 10z"/>
+            </g>
+        </svg>
+        <span class="tracking-wider text-xs font-bold">ES</span>
+    </button>
 </div>
 <a class="border border-primary text-primary bg-primary/5 dark:border-on-primary-container dark:text-on-primary-container dark:bg-on-primary-container/10 font-label-md px-5 py-2.5 rounded-lg transition-all duration-300 text-center" href="conoce-yalu.html">
     Conoce a Yalu Rivas
@@ -320,21 +320,8 @@
 </div>
 <div class="flex items-center gap-1.5 sm:gap-2 md:hidden">
 <!-- Language Selector Mobile Header -->
-<div class="inline-flex items-center p-0.5 bg-surface-container/90 border border-outline-variant/40 rounded-full shadow-2xs gap-0.5 text-xs font-bold" role="group" aria-label="Cambiar idioma">
-    <button type="button" onclick="setSiteLanguage('es')" class="lang-btn-es inline-flex items-center gap-1 px-2 py-1 rounded-full transition-all duration-200 bg-primary text-white shadow-2xs" title="Español">
-        <svg class="w-3.5 h-2.5 rounded-[1px] shadow-2xs shrink-0" viewBox="0 0 640 480" aria-hidden="true">
-            <path fill="#aa151b" d="M0 0h640v480H0z"/>
-            <path fill="#f1bf00" d="M0 120h640v240H0z"/>
-            <g transform="translate(160 240) scale(1.6)">
-                <path fill="#aa151b" d="M-20-30h40v35c0 15-20 25-20 25s-20-10-20-25z"/>
-                <path fill="#f1bf00" d="M-14-24h28v28c0 10-14 18-14 18s-14-8-14-18z"/>
-                <circle cx="0" cy="-6" r="6" fill="#aa151b"/>
-                <path fill="#f1bf00" d="M-18-36l6-10 12 6 12-6 6 10z"/>
-            </g>
-        </svg>
-        <span class="tracking-wider text-[11px] font-bold">ES</span>
-    </button>
-    <button type="button" onclick="setSiteLanguage('en')" class="lang-btn-en inline-flex items-center gap-1 px-2 py-1 rounded-full transition-all duration-200 text-text-secondary hover:text-primary" title="English">
+<div class="inline-flex items-center p-0.5 bg-surface-container/90 border border-outline-variant/40 rounded-full shadow-2xs gap-0.5 text-xs font-bold notranslate" role="group" aria-label="Cambiar idioma" translate="no">
+    <button type="button" onclick="setSiteLanguage('en')" class="lang-btn-en inline-flex items-center gap-1 px-2 py-1 rounded-full transition-all duration-200 bg-primary text-white shadow-2xs" title="English">
         <svg class="w-3.5 h-2.5 rounded-[1px] shadow-2xs shrink-0" viewBox="0 0 640 480" aria-hidden="true">
             <g fill="#b22234">
                 <path d="M0 0h640v37H0zm0 74h640v37H0zm0 74h640v37H0zm0 74h640v37H0zm0 74h640v37H0zm0 74h640v37H0zm0 74h640v37H0z"/>
@@ -353,6 +340,19 @@
             </g>
         </svg>
         <span class="tracking-wider text-[11px] font-bold">EN</span>
+    </button>
+    <button type="button" onclick="setSiteLanguage('es')" class="lang-btn-es inline-flex items-center gap-1 px-2 py-1 rounded-full transition-all duration-200 text-text-secondary hover:text-primary" title="Español">
+        <svg class="w-3.5 h-2.5 rounded-[1px] shadow-2xs shrink-0" viewBox="0 0 640 480" aria-hidden="true">
+            <path fill="#aa151b" d="M0 0h640v480H0z"/>
+            <path fill="#f1bf00" d="M0 120h640v240H0z"/>
+            <g transform="translate(160 240) scale(1.6)">
+                <path fill="#aa151b" d="M-20-30h40v35c0 15-20 25-20 25s-20-10-20-25z"/>
+                <path fill="#f1bf00" d="M-14-24h28v28c0 10-14 18-14 18s-14-8-14-18z"/>
+                <circle cx="0" cy="-6" r="6" fill="#aa151b"/>
+                <path fill="#f1bf00" d="M-18-36l6-10 12 6 12-6 6 10z"/>
+            </g>
+        </svg>
+        <span class="tracking-wider text-[11px] font-bold">ES</span>
     </button>
 </div>
 <a href="https://wa.me/19195196704" target="_blank" class="bg-primary hover:bg-primary-container text-on-primary text-xs font-bold px-2.5 sm:px-3 py-2 rounded-lg shadow-sm transition-all duration-300 text-center">
@@ -380,21 +380,8 @@
                 <span class="text-xs font-bold text-primary dark:text-on-primary">Idioma / Language</span>
                 <span class="text-[11px] text-text-secondary dark:text-on-primary-container">Selecciona tu idioma</span>
             </div>
-            <div class="inline-flex items-center p-0.5 bg-white border border-outline-variant/40 rounded-full shadow-2xs gap-0.5 text-xs font-bold" role="group" aria-label="Cambiar idioma">
-                <button type="button" onclick="setSiteLanguage('es')" class="lang-btn-es inline-flex items-center gap-1 px-2.5 py-1 rounded-full transition-all duration-200 bg-primary text-white shadow-2xs">
-                    <svg class="w-3.5 h-2.5 rounded-[1px] shadow-2xs shrink-0" viewBox="0 0 640 480" aria-hidden="true">
-                        <path fill="#aa151b" d="M0 0h640v480H0z"/>
-                        <path fill="#f1bf00" d="M0 120h640v240H0z"/>
-                        <g transform="translate(160 240) scale(1.6)">
-                            <path fill="#aa151b" d="M-20-30h40v35c0 15-20 25-20 25s-20-10-20-25z"/>
-                            <path fill="#f1bf00" d="M-14-24h28v28c0 10-14 18-14 18s-14-8-14-18z"/>
-                            <circle cx="0" cy="-6" r="6" fill="#aa151b"/>
-                            <path fill="#f1bf00" d="M-18-36l6-10 12 6 12-6 6 10z"/>
-                        </g>
-                    </svg>
-                    <span class="tracking-wider text-[11px] font-bold">ES</span>
-                </button>
-                <button type="button" onclick="setSiteLanguage('en')" class="lang-btn-en inline-flex items-center gap-1 px-2.5 py-1 rounded-full transition-all duration-200 text-text-secondary hover:text-primary">
+            <div class="inline-flex items-center p-0.5 bg-white border border-outline-variant/40 rounded-full shadow-2xs gap-0.5 text-xs font-bold notranslate" role="group" aria-label="Cambiar idioma" translate="no">
+                <button type="button" onclick="setSiteLanguage('en')" class="lang-btn-en inline-flex items-center gap-1 px-2.5 py-1 rounded-full transition-all duration-200 bg-primary text-white shadow-2xs">
                     <svg class="w-3.5 h-2.5 rounded-[1px] shadow-2xs shrink-0" viewBox="0 0 640 480" aria-hidden="true">
                         <g fill="#b22234">
                             <path d="M0 0h640v37H0zm0 74h640v37H0zm0 74h640v37H0zm0 74h640v37H0zm0 74h640v37H0zm0 74h640v37H0zm0 74h640v37H0z"/>
@@ -413,6 +400,19 @@
                         </g>
                     </svg>
                     <span class="tracking-wider text-[11px] font-bold">EN</span>
+                </button>
+                <button type="button" onclick="setSiteLanguage('es')" class="lang-btn-es inline-flex items-center gap-1 px-2.5 py-1 rounded-full transition-all duration-200 text-text-secondary hover:text-primary">
+                    <svg class="w-3.5 h-2.5 rounded-[1px] shadow-2xs shrink-0" viewBox="0 0 640 480" aria-hidden="true">
+                        <path fill="#aa151b" d="M0 0h640v480H0z"/>
+                        <path fill="#f1bf00" d="M0 120h640v240H0z"/>
+                        <g transform="translate(160 240) scale(1.6)">
+                            <path fill="#aa151b" d="M-20-30h40v35c0 15-20 25-20 25s-20-10-20-25z"/>
+                            <path fill="#f1bf00" d="M-14-24h28v28c0 10-14 18-14 18s-14-8-14-18z"/>
+                            <circle cx="0" cy="-6" r="6" fill="#aa151b"/>
+                            <path fill="#f1bf00" d="M-18-36l6-10 12 6 12-6 6 10z"/>
+                        </g>
+                    </svg>
+                    <span class="tracking-wider text-[11px] font-bold">ES</span>
                 </button>
             </div>
         </div>
@@ -573,21 +573,10 @@ if (menuBtn && mobileMenu && closeMenu) {
 }
 </script>
 
-<!-- Google Translate Element & Language Controller -->
+<!-- Google Translate Element & Language Controller (Default: English) -->
 <div id="google_translate_element" aria-hidden="true"></div>
 <script type="text/javascript">
-function googleTranslateElementInit() {
-    new google.translate.TranslateElement({
-        pageLanguage: 'es',
-        includedLanguages: 'es,en',
-        autoDisplay: false
-    }, 'google_translate_element');
-}
-</script>
-<script type="text/javascript" src="//translate.google.com/translate_a/element.js?cb=googleTranslateElementInit"></script>
-
-<script>
-// Language Switcher Logic (Immediate, Unencoded Cookie)
+// Language Switcher Logic (Default: English, Immediate Unencoded Cookie)
 function getGoogTransCookie() {
     const match = document.cookie.match(/(?:^|;\s*)googtrans=([^;]*)/);
     return match ? match[1] : null;
@@ -621,6 +610,57 @@ function setGoogTransCookie(val) {
     }
 }
 
+function getPreferredLanguage() {
+    let saved = null;
+    try { saved = localStorage.getItem('site_lang'); } catch (e) {}
+    if (saved === 'es') return 'es';
+    return 'en';
+}
+
+// Set googtrans cookie synchronously BEFORE Google Translate element.js loads
+(function bootstrapDefaultLanguage() {
+    if (getPreferredLanguage() === 'es') {
+        clearGoogTransCookie();
+    } else {
+        setGoogTransCookie('/es/en');
+    }
+})();
+
+function ensureEnglishFallback() {
+    if (getPreferredLanguage() !== 'en') return;
+    let attempts = 0;
+    const timer = setInterval(function() {
+        attempts++;
+        const isTranslated = document.documentElement.classList.contains('translated-ltr') ||
+                             document.body.classList.contains('translated-ltr');
+        if (isTranslated) {
+            clearInterval(timer);
+            return;
+        }
+        const combo = document.querySelector('.goog-te-combo');
+        if (combo && attempts >= 3) {
+            if (combo.value !== 'en') {
+                combo.value = 'en';
+                if (typeof combo.onchange === 'function') combo.onchange();
+                combo.dispatchEvent(new Event('change', { bubbles: true }));
+                combo.dispatchEvent(new Event('input', { bubbles: true }));
+            }
+            if (attempts >= 12) clearInterval(timer);
+        } else if (attempts >= 16) {
+            clearInterval(timer);
+        }
+    }, 250);
+}
+
+function googleTranslateElementInit() {
+    new google.translate.TranslateElement({
+        pageLanguage: 'es',
+        includedLanguages: 'es,en',
+        autoDisplay: false
+    }, 'google_translate_element');
+    ensureEnglishFallback();
+}
+
 function updateLanguageUI(lang) {
     const isEn = lang === 'en';
     document.querySelectorAll('.lang-btn-es').forEach(btn => {
@@ -645,7 +685,7 @@ function updateLanguageUI(lang) {
 
 function setSiteLanguage(lang) {
     updateLanguageUI(lang);
-    localStorage.setItem('site_lang', lang);
+    try { localStorage.setItem('site_lang', lang); } catch (e) {}
 
     if (lang === 'es') {
         clearGoogTransCookie();
@@ -678,19 +718,11 @@ function setSiteLanguage(lang) {
         if (!isTranslated) {
             window.location.reload();
         }
-    }, 180);
+    }, 250);
 }
 
 function initLanguagePreference() {
-    const cookie = getGoogTransCookie();
-    let lang = 'es';
-    if (cookie && cookie.indexOf('/en') !== -1) {
-        lang = 'en';
-    } else if (localStorage.getItem('site_lang') === 'en') {
-        lang = 'en';
-        setGoogTransCookie('/es/en');
-    }
-    updateLanguageUI(lang);
+    updateLanguageUI(getPreferredLanguage());
 }
 
 if (document.readyState === 'loading') {
@@ -699,4 +731,5 @@ if (document.readyState === 'loading') {
     initLanguagePreference();
 }
 </script>
+<script type="text/javascript" src="//translate.google.com/translate_a/element.js?cb=googleTranslateElementInit"></script>
 </body></html>

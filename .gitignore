@@ -6,3 +6,4 @@ Thumbs.db
 .idea/
 .vscode/
 /scratch/
+campaign_delivery_report*.json
